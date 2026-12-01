@@ -23,6 +23,8 @@ Four workflow files and one config file, all written or scaffolded by `foundry i
 | `.github/workflows/publish-branch.yml` | Publishes `integration` to the Pages root and `main` to `/main/` on every push. |
 | `.joynt-foundry.yml` | Branch names, verify commands, preview URL template, the `verify_preview` checks that run against the live preview before a PR is marked ready. |
 
+Two more files tell a local Claude Code session how to work here. `.claude/skills/foundry/SKILL.md` is the Foundry skill: the general rules (changes go through issues, a person posts the `@foundry` commands, Foundry PRs are reviewed against their issue). `docs/foundry.md` holds what is particular to this repository. Both were added by hand rather than by `foundry init`; the skill is a copy of the file `foundry init` installs from `@joynt/foundry` 0.1.65.
+
 Branch model: `integration` is the default branch and where task PRs land; `main` is production and receives promotion PRs from `integration`. Foundry brings this model to a repo; the names are configuration.
 
 ## Can I run it?
