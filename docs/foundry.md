@@ -1,6 +1,6 @@
-Sessions load the skill from `.claude/skills/foundry/SKILL.md` for the general rules, and this file holds what is particular to this repository.
-
 # Foundry in this repository
+
+Sessions load the skill from `.claude/skills/foundry/SKILL.md` for the general rules, and this file holds what is particular to this repository.
 
 ## How work is done
 
